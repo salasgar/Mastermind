@@ -10,7 +10,7 @@ Ficha del proyecto —rutas, decisiones, protocolo común, frase de arranque—:
 Autorizaciones firmadas: `autorizaciones.md`
 Ninguno de los dos se regenera nunca; este fichero sí, entero.
 
-Regenerado: 2026-12-21T12:23:36Z · por la sesión s-20261221T113800-b1a1e203 (al cerrar la 04)
+Regenerado: 2026-12-21T12:32:51Z · por la sesión s-20261221T113800-cc517ae1 (al cerrar la 06)
 
 ## Antes de hacer nada
 
@@ -74,8 +74,8 @@ fichero; BLOQUEADA si falta una precondición; PENDIENTE en lo demás. «Banda»
 | 03 | Estrategias, Worker y simulador | tareas/tarea-03-estrategias.md | 02 LISTA | 60 min | MEDIO | — | `src/estrategias/`, `src/trabajador.js`, `tests/estrategias-*.test.js` | LISTA | |
 | 04 | Interfaz de juego | tareas/tarea-04-interfaz.md | 03 LISTA | 90 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/` | LISTA | |
 | 05 | Investigación sin trampas (preguntas 1-2) | tareas/tarea-05-investigacion-sin-trampas.md | 02 LISTA | 120 min | ALTO | — | `investigacion/sin-trampas/`, `docs/investigacion/sin-trampas.*` | LISTA | |
-| 06 | Investigación con trampas (pregunta 3) | tareas/tarea-06-investigacion-con-trampas.md | 02 LISTA | 90 min | ALTO | — | `investigacion/con-trampas/`, `docs/investigacion/con-trampas.*` | EN CURSO | s-20261221T113800-cc517ae1 · caduca 14:38Z |
-| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | BLOQUEADA (espera a 06) | |
+| 06 | Investigación con trampas (pregunta 3) | tareas/tarea-06-investigacion-con-trampas.md | 02 LISTA | 90 min | ALTO | — | `investigacion/con-trampas/`, `docs/investigacion/con-trampas.*` | LISTA | |
+| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | PENDIENTE (precondiciones cumplidas: libre) | |
 | 08 | GitHub y Pages | tareas/tarea-08-github-pages.md | 01 LISTA y firma A1 (mírala en `autorizaciones.md`) | 15 min | BAJO | — (va tras la 01) | ninguno del producto (remoto y ajustes de GitHub) | LISTA | |
 
 Bandas hoy (de `proyecto.md`, comprobado el 2026-12-08): ALTO = Opus 5.5, esfuerzo Alto · MEDIO = Sonnet 5.5, esfuerzo
@@ -85,6 +85,7 @@ Medio · BAJO = Haiku 5.5, esfuerzo Medio.
 
 Derivado de `hechos/terminadas/`. Una línea por fichero, más reciente arriba.
 
+- LISTA · tarea 06 · 2026-12-21 12:32 · s-20261221T113800-cc517ae1 · commit 75ece6b · npm test en verde (14 pruebas) + 7 de investigacion/con-trampas · reparto/hechos/terminadas/
 - LISTA · tarea 04 · 2026-12-21 12:23 · s-20261221T113800-b1a1e203 · commit 7b6432d · npm test en verde (14 pruebas) y comprobar-web.sh TODO OK · reparto/hechos/terminadas/
 - LISTA · tarea 05 · 2026-12-21 12:20 · s-20261221T113759-745833ef · commit c518e9f · npm test en verde (14 pruebas) + 11 de investigacion/sin-trampas · reparto/hechos/terminadas/
 - LISTA · tarea 08 · 2026-12-21 11:38 · s-20261221T113806-1fca76b5 · sin commit de código (GitHub y Pages ya estaban; comprobado) · reparto/hechos/terminadas/
@@ -97,6 +98,6 @@ Derivado de `hechos/terminadas/`. Una línea por fichero, más reciente arriba.
 
 Derivado de `hechos/incidencias/`.
 
-(vacío todavía)
+- s-20261221T113800-cc517ae1 (tarea 06), 12:21Z · hallazgo para la 04 y la 07, no un choque: `elegirIntento` tarda 21,5 s en la primera ronda de 4×10; propuesta de `dos-pasos` y de minimax contra tramposos · reparto/hechos/incidencias/s-20261221T113800-cc517ae1.md
 
 Los automatismos activos y las rutas del proyecto están en `proyecto.md`, no aquí.

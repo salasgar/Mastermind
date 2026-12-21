@@ -57,6 +57,13 @@ respuesta corta a la pregunta 3 y hallazgos que pidan decisión, `CERRADA`, tabl
 ## Trampas conocidas
 - Las de la 05 (YouTube irrelevante; `investigacion/` fuera de `npm test`; cálculos largos en segundo plano con latidos).
 - El minimax exacto explota rápido: 4×6 sin restricciones es asequible con memoización; 4×10 probablemente no. Di el límite.
+- (Añadido por la 06, s-20261221T113800-cc517ae1.) Medido: 4×6 sale en ~3 s y 4×8 en ~15 s con simetría en la raíz;
+  sin ella, 3×7 no terminaba en 5 min. 4×9, 4×10, 3×10, 5×5 y 6×4 no terminan en 10 min con JavaScript; de 4×10 solo
+  sale «un par solo junto a impares» (4,5 min).
+- `node --test investigacion/con-trampas/` (carpeta sola) falla en Node 26: hay que pasar el patrón entre comillas,
+  `node --test "investigacion/con-trampas/*.test.js"`.
+- En zsh, `${(z)…}` con `${(Q)…}` se come las comillas de un JSON pasado como argumento: escribir cada caso a mano.
+- No editar un guion de shell mientras corre en segundo plano: zsh lo lee por trozos.
 
 ## Prohibido
 - Lo mismo que la 05: no mezclar demostrado, calculado y estimado; no citar sin comprobar.
