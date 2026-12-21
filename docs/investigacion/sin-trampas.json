@@ -1,0 +1,955 @@
+{
+ "generado": "2026-12-21",
+ "tablas": [
+  {
+   "id": "medias-exactas",
+   "titulo": "Adivinar sin trampas: media óptima exacta y estrategias de la app (códigos al azar)",
+   "columnas": [
+    "Caso",
+    "Códigos",
+    "Media óptima",
+    "Suma óptima",
+    "Peor caso óptimo",
+    "Entropía (media / máx.)",
+    "Minimax (media / máx.)",
+    "Aleatoria entre compatibles",
+    "Primer intento óptimo",
+    "Segundos"
+   ],
+   "filas": [
+    [
+     "2×3",
+     9,
+     2.3333,
+     "21/9",
+     3,
+     "2.3333 / 3",
+     "2.6667 / 4",
+     2.4815,
+     "01",
+     0
+    ],
+    [
+     "2×4",
+     16,
+     2.8125,
+     "45/16",
+     4,
+     "2.8125 / 4",
+     "2.8125 / 4",
+     2.9427,
+     "01",
+     0
+    ],
+    [
+     "2×5",
+     25,
+     3.24,
+     "81/25",
+     4,
+     "3.24 / 4",
+     "3.36 / 5",
+     3.4033,
+     "01",
+     0.1
+    ],
+    [
+     "2×6",
+     36,
+     3.6667,
+     "132/36",
+     5,
+     "3.6667 / 5",
+     "3.6667 / 5",
+     3.8727,
+     "01",
+     0.1
+    ],
+    [
+     "3×3",
+     27,
+     2.7037,
+     "73/27",
+     4,
+     "2.7037 / 4",
+     "2.7407 / 4",
+     2.8807,
+     "001",
+     0
+    ],
+    [
+     "3×4",
+     64,
+     3.2188,
+     "206/64",
+     4,
+     "3.25 / 4",
+     "3.375 / 4",
+     3.367,
+     "001",
+     0.5
+    ],
+    [
+     "4×3",
+     81,
+     3.037,
+     "246/81",
+     4,
+     "3.0864 / 4",
+     "3.1728 / 4",
+     3.2169,
+     "0012",
+     0.4
+    ],
+    [
+     "2×8",
+     64,
+     4.4375,
+     "284/64",
+     6,
+     "4.4375 / 6",
+     "4.4531 / 6",
+     4.826,
+     "01",
+     2.8
+    ],
+    [
+     "3×5",
+     125,
+     3.608,
+     "451/125",
+     5,
+     "3.624 / 5",
+     "3.704 / 5",
+     3.8189,
+     "012",
+     22.8
+    ],
+    [
+     "2×10",
+     100,
+     5.17,
+     "517/100",
+     7,
+     "5.17 / 7",
+     "5.2 / 7",
+     5.7937,
+     "01",
+     25.6
+    ],
+    [
+     "3×5 sin-repeticion",
+     60,
+     3.2667,
+     "196/60",
+     4,
+     "3.2667 / 4",
+     "3.35 / 4",
+     3.3014,
+     "012",
+     0.2
+    ],
+    [
+     "3×6 sin-repeticion",
+     120,
+     3.6333,
+     "436/120",
+     5,
+     "3.6333 / 5",
+     "3.75 / 5",
+     3.6927,
+     "012",
+     4.4
+    ],
+    [
+     "4×5 sin-repeticion",
+     120,
+     3.85,
+     "462/120",
+     5,
+     "3.8583 / 5",
+     "3.975 / 5",
+     3.9484,
+     "0123",
+     38.6
+    ],
+    [
+     "3×6 sin-consecutivas-iguales",
+     150,
+     3.7067,
+     "556/150",
+     5,
+     "3.74 / 5",
+     "3.86 / 5",
+     3.8868,
+     "012",
+     24
+    ],
+    [
+     "4×4 sin-consecutivas-iguales",
+     108,
+     3.2037,
+     "346/108",
+     4,
+     "3.2685 / 4",
+     "3.2685 / 4",
+     3.4014,
+     "0102",
+     6.5
+    ],
+    [
+     "4×6 paridad-alterna",
+     162,
+     3.4321,
+     "556/162",
+     4,
+     "3.4815 / 5",
+     "3.6852 / 4",
+     3.6279,
+     "0103",
+     8.4
+    ],
+    [
+     "3×6 sin-dos-pares-seguidas",
+     135,
+     3.6667,
+     "495/135",
+     5,
+     "3.7037 / 5",
+     "3.8593 / 5",
+     3.9693,
+     "013",
+     23.7
+    ],
+    [
+     "3×6 diferencia-minima(k=3)",
+     78,
+     3.3846,
+     "264/78",
+     4,
+     "3.4103 / 4",
+     "3.5641 / 4",
+     3.649,
+     "024",
+     0.6
+    ],
+    [
+     "4×4",
+     256,
+     3.5352,
+     "905/256",
+     4,
+     "3.5625 / 4",
+     "3.5898 / 4",
+     3.7494,
+     "0012",
+     1005.1
+    ]
+   ],
+   "nota": "Exacto: árbol óptimo por programación dinámica sobre todos los intentos válidos (investigacion/sin-trampas/pequenos.js, que llama a nucleo.js). Las heurísticas se recorren enteras; la aleatoria es su media exacta sobre el azar. Rondas contadas incluyendo el intento que acierta."
+  },
+  {
+   "id": "media-contra-peor-caso",
+   "titulo": "¿Se puede ser óptimo en media y en peor caso a la vez?",
+   "columnas": [
+    "Caso",
+    "Peor caso óptimo",
+    "Media óptima",
+    "Mejor media sin pasar del peor caso óptimo",
+    "¿Choque?"
+   ],
+   "filas": [
+    [
+     "2×3",
+     3,
+     "21/9 = 2.3333",
+     "21/9 = 2.3333",
+     "no"
+    ],
+    [
+     "2×4",
+     4,
+     "45/16 = 2.8125",
+     "45/16 = 2.8125",
+     "no"
+    ],
+    [
+     "2×5",
+     4,
+     "81/25 = 3.24",
+     "81/25 = 3.24",
+     "no"
+    ],
+    [
+     "2×6",
+     5,
+     "132/36 = 3.6667",
+     "132/36 = 3.6667",
+     "no"
+    ],
+    [
+     "3×3",
+     4,
+     "73/27 = 2.7037",
+     "73/27 = 2.7037",
+     "no"
+    ],
+    [
+     "3×4",
+     4,
+     "206/64 = 3.2188",
+     "206/64 = 3.2188",
+     "no"
+    ],
+    [
+     "4×3",
+     4,
+     "246/81 = 3.037",
+     "246/81 = 3.037",
+     "no"
+    ],
+    [
+     "3×5 sin-repeticion",
+     4,
+     "196/60 = 3.2667",
+     "196/60 = 3.2667",
+     "no"
+    ],
+    [
+     "4×6 paridad-alterna",
+     4,
+     "556/162 = 3.4321",
+     "556/162 = 3.4321",
+     "no"
+    ],
+    [
+     "3×6 diferencia-minima(k=3)",
+     4,
+     "264/78 = 3.3846",
+     "265/78 = 3.3974",
+     "sí"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/conflicto.js. Exacto."
+  },
+  {
+   "id": "elegir-codigo",
+   "titulo": "Elegir el código: valor del juego (quien elige contra quien adivina, pago = rondas medias) frente a elegir al azar",
+   "columnas": [
+    "Caso",
+    "Rondas medias si el código es uniforme",
+    "Valor del juego (elección óptima)",
+    "Ganancia",
+    "Pesos óptimos por tipo de código (uniforme entre paréntesis)"
+   ],
+   "filas": [
+    [
+     "2×3",
+     2.3333,
+     2.4167,
+     "+0.0833",
+     "00: 0.5 (0.333) · 01: 0.5 (0.667)"
+    ],
+    [
+     "2×4",
+     2.8125,
+     2.8125,
+     "+0",
+     "00: 0.25 (0.25) · 01: 0.75 (0.75)"
+    ],
+    [
+     "2×5",
+     3.24,
+     3.2667,
+     "+0.0267",
+     "00: 0.333 (0.2) · 01: 0.667 (0.8)"
+    ],
+    [
+     "3×3",
+     2.7037,
+     2.7037,
+     "+0",
+     "000: 0.111 (0.111) · 001: 0.667 (0.667) · 012: 0.222 (0.222)"
+    ],
+    [
+     "3×4",
+     3.2188,
+     3.2206,
+     "+0.0018",
+     "000: 0.118 (0.063) · 001: 0.529 (0.563) · 012: 0.353 (0.375)"
+    ],
+    [
+     "4×3",
+     3.037,
+     3.0455,
+     "+0.0084",
+     "0000: 0 (0.037) · 0001: 0.364 (0.296) · 0011: 0.273 (0.222) · 0012: 0.364 (0.444)"
+    ],
+    [
+     "3×5 sin-repeticion",
+     3.2667,
+     3.2667,
+     "+0",
+     "012: 1 (1)"
+    ],
+    [
+     "4×4 sin-consecutivas-iguales",
+     3.2037,
+     3.2917,
+     "+0.088",
+     "0101: 0 (0.111) · 0102: 0 (0.444) · 0120: 0 (0.222) · 0123: 1 (0.222)"
+    ],
+    [
+     "4×6 paridad-alterna",
+     3.4321,
+     3.4324,
+     "+0.0003",
+     "0101: 0.135 (0.111) · 0103: 0.541 (0.444) · 0123: 0.324 (0.444)"
+    ],
+    [
+     "3×6 diferencia-minima(k=3)",
+     3.3846,
+     3.3919,
+     "+0.0073",
+     "004: 0.081 (0.077) · 005: 0.081 (0.077) · 014: 0.162 (0.154) · 015: 0.162 (0.154) · 024: 0.324 (0.308) · 025: 0.108 (0.154) · 044: 0.081 (0.077)"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/juego-codigo.js: doble oráculo; el juego restringido se resuelve con lp.js y la mejor respuesta es exacta, así que el valor es exacto (diferencia entre las dos cotas < 1e-9). Cada tipo de código es una órbita por permutaciones de posiciones y de cifras que respetan las reglas; el representante es el menor código de la órbita. Los pesos óptimos pueden no ser únicos."
+  },
+  {
+   "id": "carrera-exacta",
+   "titulo": "Carrera simultánea (códigos al azar): saldo P(gano) − P(pierdo) de la media óptima contra otras estrategias",
+   "columnas": [
+    "Caso",
+    "contra peor caso óptimo",
+    "contra minimax",
+    "contra entropía",
+    "contra aleatoria",
+    "Lo más que se le saca a la media óptima",
+    "Conociendo la ronda en que acierta el rival",
+    "Regla «jugársela»"
+   ],
+   "filas": [
+    [
+     "2×3",
+     "+0.0988",
+     "+0.2469",
+     "+0",
+     "+0.0988",
+     "+0",
+     "+0",
+     "+0"
+    ],
+    [
+     "2×4",
+     "+0.1797",
+     "+0",
+     "+0",
+     "+0.0785",
+     "+0",
+     "+0",
+     "+0"
+    ],
+    [
+     "2×5",
+     "+0.1344",
+     "+0.0992",
+     "+0.0192",
+     "+0.0877",
+     "0",
+     "+0.0192",
+     "+0"
+    ],
+    [
+     "2×6",
+     "+0.1188",
+     "+0.0015",
+     "-0.0069",
+     "+0.0862",
+     "+0.017",
+     "+0.0532",
+     "+0.00463"
+    ],
+    [
+     "3×3",
+     "+0.1811",
+     "+0.0261",
+     "0",
+     "+0.1266",
+     "0",
+     "0",
+     "+0"
+    ],
+    [
+     "3×4",
+     "+0.4854",
+     "+0.1274",
+     "+0.0239",
+     "+0.1048",
+     "+0.0039",
+     "+0.0083",
+     "+0"
+    ],
+    [
+     "4×3",
+     "+0.4681",
+     "+0.12",
+     "+0.0401",
+     "+0.139",
+     "+0.0008",
+     "+0.0069",
+     "+0"
+    ],
+    [
+     "3×5 sin-repeticion",
+     "+0.4",
+     "+0.07",
+     "+0",
+     "+0.0348",
+     "+0",
+     "+0.0028",
+     "+0"
+    ],
+    [
+     "4×4 sin-consecutivas-iguales",
+     "+0.3457",
+     "+0.0556",
+     "+0.0535",
+     "+0.1398",
+     "0",
+     "+0.0009",
+     "+0.00009"
+    ],
+    [
+     "4×6 paridad-alterna",
+     "+0.4273",
+     "+0.213",
+     "+0.0425",
+     "+0.121",
+     "+0.0102",
+     "+0.0171",
+     "+0.00613"
+    ],
+    [
+     "3×6 sin-dos-pares-seguidas",
+     "+0.3599",
+     "+0.1362",
+     "+0.0335",
+     "+0.1787",
+     "+0.0137",
+     "+0.0249",
+     "+0.00461"
+    ],
+    [
+     "3×6 diferencia-minima(k=3)",
+     "+0.3711",
+     "+0.1593",
+     "+0.0242",
+     "+0.1435",
+     "+0.0173",
+     "+0.0204",
+     "+0.00937"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/carrera.js. Exacto. «Lo más que se le saca»: mejor respuesta exacta entre estrategias que no miran al rival. «Conociendo la ronda»: si el rival juega un árbol determinista conocido, como uno sabe su propio código sabe en qué ronda acertará el rival y juega para eso. «Jugársela»: si al rival le queda un único código posible, intentar un código compatible (ganancia sobre no hacerlo)."
+  },
+  {
+   "id": "carrera-equilibrio",
+   "titulo": "Carrera: la estrategia de equilibrio (entre las que no miran al rival) frente a la de media óptima",
+   "columnas": [
+    "Caso",
+    "Media del equilibrio",
+    "Media óptima",
+    "Distribución de rondas del equilibrio (1, 2, 3…)",
+    "Distribución de la media óptima (1, 2, 3…)"
+   ],
+   "filas": [
+    [
+     "2×3",
+     2.3333,
+     2.3333,
+     "0.111 · 0.444 · 0.444 · 0 · 0 · 0 · 0",
+     "0.111 · 0.444 · 0.444 · 0 · 0 · 0 · 0"
+    ],
+    [
+     "2×4",
+     2.8125,
+     2.8125,
+     "0.063 · 0.25 · 0.5 · 0.188 · 0 · 0 · 0",
+     "0.063 · 0.25 · 0.5 · 0.188 · 0 · 0 · 0"
+    ],
+    [
+     "2×5",
+     3.24,
+     3.24,
+     "0.04 · 0.16 · 0.4 · 0.32 · 0.08 · 0 · 0",
+     "0.04 · 0.16 · 0.4 · 0.32 · 0.08 · 0 · 0"
+    ],
+    [
+     "2×6",
+     3.6667,
+     3.6667,
+     "0.028 · 0.056 · 0.278 · 0.5 · 0.139 · 0 · 0",
+     "0.028 · 0.111 · 0.222 · 0.444 · 0.194 · 0 · 0"
+    ],
+    [
+     "3×3",
+     2.7037,
+     2.7037,
+     "0.037 · 0.259 · 0.667 · 0.037 · 0 · 0 · 0",
+     "0.037 · 0.259 · 0.667 · 0.037 · 0 · 0 · 0"
+    ],
+    [
+     "3×4",
+     3.2188,
+     3.2188,
+     "0.016 · 0.078 · 0.578 · 0.328 · 0 · 0 · 0",
+     "0.016 · 0.094 · 0.547 · 0.344 · 0 · 0 · 0"
+    ],
+    [
+     "4×3",
+     3.037,
+     3.037,
+     "0.012 · 0.086 · 0.753 · 0.148 · 0 · 0 · 0",
+     "0.012 · 0.099 · 0.728 · 0.16 · 0 · 0 · 0"
+    ],
+    [
+     "3×5 sin-repeticion",
+     3.2667,
+     3.2667,
+     "0.017 · 0.083 · 0.517 · 0.383 · 0 · 0 · 0",
+     "0.017 · 0.083 · 0.517 · 0.383 · 0 · 0 · 0"
+    ],
+    [
+     "4×4 sin-consecutivas-iguales",
+     3.2037,
+     3.2037,
+     "0.009 · 0.102 · 0.565 · 0.324 · 0 · 0 · 0",
+     "0.009 · 0.102 · 0.565 · 0.324 · 0 · 0 · 0"
+    ],
+    [
+     "4×6 paridad-alterna",
+     3.4321,
+     3.4321,
+     "0.006 · 0.068 · 0.451 · 0.438 · 0.037 · 0 · 0",
+     "0.006 · 0.068 · 0.426 · 0.488 · 0.012 · 0 · 0"
+    ],
+    [
+     "3×6 sin-dos-pares-seguidas",
+     3.6667,
+     3.6667,
+     "0.007 · 0.03 · 0.319 · 0.578 · 0.067 · 0 · 0",
+     "0.007 · 0.044 · 0.267 · 0.637 · 0.044 · 0 · 0"
+    ],
+    [
+     "3×6 diferencia-minima(k=3)",
+     3.3846,
+     3.3846,
+     "0.013 · 0.064 · 0.5 · 0.372 · 0.051 · 0 · 0",
+     "0.013 · 0.064 · 0.462 · 0.449 · 0.013 · 0 · 0"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/carrera.js (doble oráculo con mejor respuesta exacta; termina cuando nadie saca nada). Exacto."
+  },
+  {
+   "id": "grandes",
+   "titulo": "Casos grandes: estrategias de la app recorridas sobre todos los códigos",
+   "columnas": [
+    "Caso",
+    "Estrategia",
+    "Primer intento",
+    "Rondas medias",
+    "Máximo",
+    "Distribución (1, 2, 3…)"
+   ],
+   "filas": [
+    [
+     "4×6",
+     "minimax",
+     "0011",
+     "4.4761 (5801/1296)",
+     5,
+     "0.001 · 0.005 · 0.048 · 0.411 · 0.535 · 0 · 0 · 0 · 0"
+    ],
+    [
+     "4×6",
+     "entropia",
+     "0123",
+     "4.4151 (5722/1296)",
+     6,
+     "0.001 · 0.003 · 0.055 · 0.472 · 0.46 · 0.009 · 0 · 0 · 0"
+    ],
+    [
+     "4×6",
+     "aleatoria",
+     "(al azar)",
+     "4.64 ± 0.012",
+     8,
+     "0.001 · 0.011 · 0.076 · 0.326 · 0.442 · 0.134 · 0.01 · 0 · 0"
+    ],
+    [
+     "4×8",
+     "minimax",
+     "0123",
+     "5.1831 (21230/4096)",
+     6,
+     "0 · 0 · 0.014 · 0.122 · 0.53 · 0.334 · 0 · 0 · 0"
+    ],
+    [
+     "4×8",
+     "entropia",
+     "0123",
+     "5.0508 (20688/4096)",
+     7,
+     "0 · 0.001 · 0.017 · 0.145 · 0.602 · 0.233 · 0.001 · 0 · 0"
+    ],
+    [
+     "4×8",
+     "aleatoria",
+     "(al azar)",
+     "5.422 ± 0.009",
+     9,
+     "0 · 0.004 · 0.026 · 0.135 · 0.362 · 0.343 · 0.114 · 0.015 · 0.001"
+    ],
+    [
+     "4×10 sin-repeticion",
+     "minimax",
+     "0123",
+     "5.3847 (27139/5040)",
+     7,
+     "0 · 0.001 · 0.009 · 0.102 · 0.421 · 0.427 · 0.04 · 0 · 0"
+    ],
+    [
+     "4×10 sin-repeticion",
+     "entropia",
+     "0123",
+     "5.2429 (26424/5040)",
+     8,
+     "0 · 0.001 · 0.012 · 0.121 · 0.493 · 0.353 · 0.019 · 0 · 0"
+    ],
+    [
+     "4×10 sin-repeticion",
+     "aleatoria",
+     "(al azar)",
+     "5.474 ± 0.009",
+     9,
+     "0 · 0.003 · 0.021 · 0.119 · 0.355 · 0.37 · 0.122 · 0.01 · 0"
+    ],
+    [
+     "4×10",
+     "minimax",
+     "0123",
+     "5.8103 (58103/10000)",
+     7,
+     "0 · 0 · 0.005 · 0.038 · 0.237 · 0.581 · 0.139 · 0 · 0"
+    ],
+    [
+     "4×10",
+     "entropia",
+     "0123",
+     "5.6209 (56209/10000)",
+     8,
+     "0 · 0.001 · 0.007 · 0.049 · 0.33 · 0.542 · 0.072 · 0 · 0"
+    ],
+    [
+     "4×10",
+     "aleatoria",
+     "(al azar)",
+     "6.169 ± 0.01",
+     11,
+     "0 · 0.001 · 0.011 · 0.06 · 0.2 · 0.349 · 0.261 · 0.092 · 0.022"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/grande.js. Minimax y entropía: exacto (árbol entero). Aleatoria: simulación con 50.000 partidas (20.000 en 4×6), intervalo de confianza del 95 %; su «máximo» es el de la muestra."
+  },
+  {
+   "id": "grandes-por-tipo",
+   "titulo": "Casos grandes: rondas medias que necesita cada estrategia según el tipo de código (patrón de repeticiones)",
+   "columnas": [
+    "Caso",
+    "Tipo (repeticiones)",
+    "Códigos",
+    "Minimax",
+    "Entropía",
+    "Aleatoria (simulada)"
+   ],
+   "filas": [
+    [
+     "4×6",
+     "4",
+     6,
+     4.167,
+     4,
+     4.26
+    ],
+    [
+     "4×6",
+     "3+1",
+     120,
+     4.45,
+     4.417,
+     4.57
+    ],
+    [
+     "4×6",
+     "2+2",
+     90,
+     4.378,
+     4.311,
+     4.6
+    ],
+    [
+     "4×6",
+     "2+1+1",
+     720,
+     4.472,
+     4.515,
+     4.67
+    ],
+    [
+     "4×6",
+     "1+1+1+1",
+     360,
+     4.522,
+     4.247,
+     4.62
+    ],
+    [
+     "4×8",
+     "4",
+     8,
+     4.625,
+     4.5,
+     4.85
+    ],
+    [
+     "4×8",
+     "3+1",
+     224,
+     5.228,
+     4.955,
+     5.38
+    ],
+    [
+     "4×8",
+     "2+2",
+     168,
+     5.101,
+     5.012,
+     5.4
+    ],
+    [
+     "4×8",
+     "2+1+1",
+     2016,
+     5.181,
+     5.173,
+     5.46
+    ],
+    [
+     "4×8",
+     "1+1+1+1",
+     1680,
+     5.191,
+     4.924,
+     5.38
+    ],
+    [
+     "4×10 sin-repeticion",
+     "1+1+1+1",
+     5040,
+     5.385,
+     5.243,
+     5.47
+    ],
+    [
+     "4×10",
+     "4",
+     10,
+     5.5,
+     5,
+     5.6
+    ],
+    [
+     "4×10",
+     "3+1",
+     360,
+     5.733,
+     5.653,
+     6.13
+    ],
+    [
+     "4×10",
+     "2+2",
+     270,
+     5.715,
+     5.6,
+     6.16
+    ],
+    [
+     "4×10",
+     "2+1+1",
+     4320,
+     5.846,
+     5.734,
+     6.24
+    ],
+    [
+     "4×10",
+     "1+1+1+1",
+     5040,
+     5.791,
+     5.524,
+     6.11
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/grande.js. «2+1+1» = una cifra repetida dos veces y otras dos distintas (p. ej. 0012); «1+1+1+1» = cuatro distintas. Minimax y entropía: exacto; aleatoria: simulación (pocas muestras en los tipos raros)."
+  },
+  {
+   "id": "grandes-carrera",
+   "titulo": "Casos grandes: carrera entre estrategias de la app (saldo P(gana la primera) − P(gana la segunda))",
+   "columnas": [
+    "Caso",
+    "Minimax contra entropía",
+    "Aleatoria contra entropía",
+    "Regla «jugársela» con entropía (ganancia)",
+    "Regla «jugársela» con minimax (ganancia)"
+   ],
+   "filas": [
+    [
+     "4×6",
+     "-0.0603 (gana 0.248, empata 0.443, pierde 0.309)",
+     "-0.156 ± 0.008",
+     "+0.0065",
+     "+0.0049"
+    ],
+    [
+     "4×8",
+     "-0.1049 (gana 0.24, empata 0.415, pierde 0.345)",
+     "-0.227 ± 0.006",
+     "+0.0068",
+     "+0.0058"
+    ],
+    [
+     "4×10 sin-repeticion",
+     "-0.102 (gana 0.263, empata 0.372, pierde 0.365)",
+     "-0.145 ± 0.005",
+     "+0.0055",
+     "+0.0059"
+    ],
+    [
+     "4×10",
+     "-0.1394 (gana 0.228, empata 0.405, pierde 0.367)",
+     "-0.29 ± 0.006",
+     "+0.0115",
+     "+0.0105"
+    ]
+   ],
+   "nota": "investigacion/sin-trampas/grande.js. Entre árboles deterministas, exacto; con la aleatoria, simulación con IC 95 %. «Jugársela»: los dos juegan el mismo árbol y uno de ellos, cuando al rival le queda un único código posible, intenta un código compatible."
+  }
+ ],
+ "recomendaciones": {
+  "elegirCodigo": "Al azar uniforme entre los códigos válidos: casi óptimo (en 4×6 lo óptimo, no usar nunca aaaa, solo gana 0,0008 rondas; en los casos pequeños, hasta 0,09). Excepción calculada: en 4×4 sin cifras consecutivas iguales conviene usar siempre cuatro cifras distintas. Contra el ordenador de la app en 4×10, lo que más le cuesta es un código con una cifra repetida (tipo aabc).",
+  "adivinar": "Entropía, con una simetría sorteada al empezar (no cuesta nada y evita que el humano aprenda los códigos que más le cuestan al árbol fijo) y la regla «jugársela»: si al rival le queda un único código posible, intentar un código compatible. En la carrera la entropía gana a minimax (+0,14 de saldo en 4×10) y la aleatoria pierde (−0,29). Minimizar la media no es exactamente lo óptimo en la carrera, pero el equilibrio calculado en casos pequeños tiene la misma media con menos partidas largas."
+ }
+}
