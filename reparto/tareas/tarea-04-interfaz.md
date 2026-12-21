@@ -53,6 +53,9 @@ terminada con hash, `CERRADA`, tablón, commit de `hechos/` + `_ESTADO.md`, `pus
   «Trampas comunes».
 - El Worker tarda en el primer intento de configuraciones grandes (4×10 o más): enseña «pensando…» y no bloquees la página.
 
+- (04, 2026-12-21) `--dump-dom` con `--virtual-time-budget` no espera al Worker (corta antes o ni arranca): la comprobación usa el protocolo de depuración (`herramientas/leer-autoprueba.py`). Con la máquina cargada por otras sesiones Chrome tarda en arrancar; `comprobar-web.sh` reintenta.
+- En 4×10 el primer intento con minimax tarda ~21 s (incidencia de la 06): ver la terminada de la 04.
+
 ## Prohibido
 - Cambiar `src/motor/` o `src/estrategias/` (si falta algo, en `src/ui/` o propuesta en la terminada).
 - Tocar `investigacion/`, `docs/investigacion/` o `README.md`. Bibliotecas o CDN. `git add .`, `-A`, `commit -a`,

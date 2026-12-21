@@ -10,7 +10,7 @@ Ficha del proyecto —rutas, decisiones, protocolo común, frase de arranque—:
 Autorizaciones firmadas: `autorizaciones.md`
 Ninguno de los dos se regenera nunca; este fichero sí, entero.
 
-Regenerado: 2026-12-21T12:20:44Z · por la sesión s-20261221T113759-745833ef (al cerrar la 05)
+Regenerado: 2026-12-21T12:23:36Z · por la sesión s-20261221T113800-b1a1e203 (al cerrar la 04)
 
 ## Antes de hacer nada
 
@@ -72,10 +72,10 @@ fichero; BLOQUEADA si falta una precondición; PENDIENTE en lo demás. «Banda»
 | 01 | Esqueleto local | tareas/tarea-01-esqueleto.md | 00 LISTA | 15 min | BAJO | 08 | `package.json`, `README.md`, `.gitignore`, `.nojekyll`, `index.html`, `tests/esqueleto.test.js` | LISTA | |
 | 02 | Motor | tareas/tarea-02-motor.md | 01 LISTA | 45 min | MEDIO | — | `src/motor/`, `tests/motor-*.test.js` | LISTA | |
 | 03 | Estrategias, Worker y simulador | tareas/tarea-03-estrategias.md | 02 LISTA | 60 min | MEDIO | — | `src/estrategias/`, `src/trabajador.js`, `tests/estrategias-*.test.js` | LISTA | |
-| 04 | Interfaz de juego | tareas/tarea-04-interfaz.md | 03 LISTA | 90 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/` | EN CURSO | s-20261221T113800-b1a1e203 · caduca 13:58Z |
+| 04 | Interfaz de juego | tareas/tarea-04-interfaz.md | 03 LISTA | 90 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/` | LISTA | |
 | 05 | Investigación sin trampas (preguntas 1-2) | tareas/tarea-05-investigacion-sin-trampas.md | 02 LISTA | 120 min | ALTO | — | `investigacion/sin-trampas/`, `docs/investigacion/sin-trampas.*` | LISTA | |
 | 06 | Investigación con trampas (pregunta 3) | tareas/tarea-06-investigacion-con-trampas.md | 02 LISTA | 90 min | ALTO | — | `investigacion/con-trampas/`, `docs/investigacion/con-trampas.*` | EN CURSO | s-20261221T113800-cc517ae1 · caduca 14:38Z |
-| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | BLOQUEADA (espera a 04, 06) | |
+| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | BLOQUEADA (espera a 06) | |
 | 08 | GitHub y Pages | tareas/tarea-08-github-pages.md | 01 LISTA y firma A1 (mírala en `autorizaciones.md`) | 15 min | BAJO | — (va tras la 01) | ninguno del producto (remoto y ajustes de GitHub) | LISTA | |
 
 Bandas hoy (de `proyecto.md`, comprobado el 2026-12-08): ALTO = Opus 5.5, esfuerzo Alto · MEDIO = Sonnet 5.5, esfuerzo
@@ -85,6 +85,7 @@ Medio · BAJO = Haiku 5.5, esfuerzo Medio.
 
 Derivado de `hechos/terminadas/`. Una línea por fichero, más reciente arriba.
 
+- LISTA · tarea 04 · 2026-12-21 12:23 · s-20261221T113800-b1a1e203 · commit 7b6432d · npm test en verde (14 pruebas) y comprobar-web.sh TODO OK · reparto/hechos/terminadas/
 - LISTA · tarea 05 · 2026-12-21 12:20 · s-20261221T113759-745833ef · commit c518e9f · npm test en verde (14 pruebas) + 11 de investigacion/sin-trampas · reparto/hechos/terminadas/
 - LISTA · tarea 08 · 2026-12-21 11:38 · s-20261221T113806-1fca76b5 · sin commit de código (GitHub y Pages ya estaban; comprobado) · reparto/hechos/terminadas/
 - LISTA · tarea 03 · 2026-12-21 10:55 · s-20261221T104539-187c3ba8 · commit f31975c · npm test en verde (14 pruebas) · reparto/hechos/terminadas/
