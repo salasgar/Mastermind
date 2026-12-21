@@ -1,0 +1,27 @@
+
+** Reglas del juego llamado "Mastermind":
+
+Hay 2 jugadores. Cada jugador elige un código. El jugador que antes adivine el código de su contrincante, gana el juego. El código consta de n cifras en base m. Un caso típico sería elegir un código de 4 cifras en base 10.
+Se pueden añadir reglas adicionales, como por ejemplo que junto a una cifra par siempre debe ir una cifra impar, o que no puede haber 2 cifras consecutivas iguales, o que debe haber al menos dos cifras que se diferencien más de 7 unidades, etc.
+
+Proceso del juego: Cada jugador hace un intento de adivinar el código del contrincante escribiendo un posible código que cumpla las reglas prefijadas. Cada jugador deberá contestar ese intento con la siguiente información:
+a) El número de "muertos": El número de cifras del intento que coinciden exactamente con el código a adivinar.
+b) El número de "heridos": Una vez eliminadas las cifras que coinciden exactamente, el número de cifras del intento que aparecen en el código a adivinar, pero no en el mismo lugar.
+
+Por ejemplo, imaginemos que el jugador A ha elegido el código 0093 y su adversario, el jugador B, ha elegido el 4556. Supongamos que el primer intento de A es 4567 y el primer intento de B es el 9209.
+El jugador A tendrá que responder "2 heridos" y el jugador B tendrá que responder "2 muertos y un herido".
+¿Por qué?
+El jugador A ha acertado dos cifras en su posición correcta (las dos primeras cifras). Eso son los dos "muertos". Y también ha acertado otra cifra (el 6), que aparece en el código de B, pero no en la posición en la que A la ha puesto. Ese es el "herido".
+El jugador B ha acertado uno de los ceros y el 9. El 0 es uno de los heridos y, aunque haya escrito dos nueves, solo cuenta uno de ellos, ya que el código de A solo tiene un nueve.
+
+Si ninguno de los intentos de los jugadores coincide exactamente en todas sus cifras con el código de su adversario, se vuelve a hacer otra ronda de intentos (aunque esta vez los jugadores ya tendrán más información). Si solo uno de los dos ha dado con el código de su adversario, ese será el ganador. Y si los dos han dado con el código de su adversario en la misma ronda, entonces hay un empate.
+
+** Mi modificación del juego:
+
+Mi propuesta consiste en permitir a cada jugador que haga "trampas", siempre que no se note. Me explico: cada jugador podrá posponer la elección de su código y dar cualquier respuesta a su contrincante, siempre que las respuestas que haya dado no sean incompatibles entre sí. Solamente cuando, dadas sus respuestas, ya únicamente quede una posibilidad para su código, estará obligado a elegir ese código.
+
+** PREGUNTAS QUE HAY QUE RESPONDER:
+
+1. ¿Hay una estrategia óptima para elegir el código en el caso en que no se permiten "trampas"? Si la hay, ¿cuál es?
+2. ¿Hay una estrategia óptima para adivinar el código del adversario en el caso en que no se permitan trampas? Si la hay, ¿cuál es?
+3. Las mismas preguntas anteriores pero en el caso en que se permitan trampas. En este caso no hablaríamos de una estratega para elegir el código, sino una estrategia para ir eligiendo las respuestas que más dificulten a su adversario reducir las posibilidades.https://youtu.be/PLJjugYdGJ0?si=M7RSrsopPLHzgPys
