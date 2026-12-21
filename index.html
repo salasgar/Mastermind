@@ -4,9 +4,86 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mastermind — muertos y heridos</title>
+  <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
-  <h1>Mastermind — muertos y heridos</h1>
-  <p>En construcción.</p>
+  <header>
+    <h1>Mastermind <span>muertos y heridos</span></h1>
+    <nav>
+      <button type="button" id="pestana-juego" class="activa">Jugar</button>
+      <button type="button" id="pestana-lab">Laboratorio</button>
+    </nav>
+  </header>
+
+  <main id="vista-juego">
+    <section id="panel-config">
+      <h2>Reglas de la partida</h2>
+      <div class="fila">
+        <label>Cifras (n) <input id="cfg-n" type="number" min="1" max="8" inputmode="numeric"></label>
+        <label>Base (m) <input id="cfg-m" type="number" min="2" max="16" inputmode="numeric"></label>
+      </div>
+      <fieldset>
+        <legend>Reglas adicionales sobre los códigos</legend>
+        <div id="cfg-restricciones"></div>
+        <p class="nota" id="nota-paridad">«Junto a una cifra par siempre va una impar» admite dos lecturas: <b>un par solo junto a impares</b>
+        permite dos impares seguidas (1 3 es válido); <b>pares e impares alternados</b> las prohíbe también (solo vale 1 2 3 4, no 1 3).</p>
+      </fieldset>
+      <fieldset>
+        <legend>Trampas</legend>
+        <label class="casilla"><input id="cfg-trampas-humano" type="checkbox"> Tú juegas con trampas (no fijas código; respondes tú a mano)</label>
+        <label class="casilla"><input id="cfg-trampas-ordenador" type="checkbox"> El ordenador juega con trampas</label>
+      </fieldset>
+      <div class="fila">
+        <label>Estrategia del ordenador al adivinar <select id="cfg-estrategia"></select></label>
+      </div>
+      <p class="nota" id="desc-estrategia"></p>
+      <label class="casilla" id="fila-manual"><input id="cfg-manual" type="checkbox"> Responderé yo a mano a sus intentos (si no, la aplicación los calcula con tu código)</label>
+      <label class="casilla"><input id="cfg-asistente" type="checkbox"> Asistente: cuántos códigos siguen siendo posibles</label>
+      <label id="fila-codigo">Tu código <input id="cfg-codigo" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" class="codigo"></label>
+      <p id="cuenta-validos" class="nota"></p>
+      <p id="error-config" class="error" role="alert"></p>
+      <button type="button" id="empezar" class="principal">Empezar partida</button>
+    </section>
+
+    <section id="panel-partida" hidden>
+      <div class="barra">
+        <h2 id="titulo-partida">Partida</h2>
+        <button type="button" id="otra">Nueva partida</button>
+      </div>
+      <p id="asistente" class="nota"></p>
+      <div id="resultado" class="resultado" hidden></div>
+      <div class="columnas">
+        <div>
+          <h3>Tus intentos</h3>
+          <ol id="lista-humano" class="intentos"></ol>
+        </div>
+        <div>
+          <h3>Intentos del ordenador</h3>
+          <ol id="lista-ordenador" class="intentos"></ol>
+        </div>
+      </div>
+      <form id="form-ronda" autocomplete="off">
+        <div class="ronda-ordenador">
+          <p>Intento del ordenador: <strong id="intento-ordenador" class="codigo">…</strong> <span id="pensando" class="nota">pensando…</span></p>
+          <div id="respuestas-mano" hidden>
+            <p>Tu respuesta a ese intento:</p>
+            <label>Muertos <select id="sel-muertos"></select></label>
+            <label>Heridos <select id="sel-heridos"></select></label>
+          </div>
+        </div>
+        <label>Tu intento <input id="intento" type="text" class="codigo" autocomplete="off" autocapitalize="characters" spellcheck="false"></label>
+        <p id="error-ronda" class="error" role="alert"></p>
+        <button type="submit" id="jugar" class="principal">Jugar ronda</button>
+      </form>
+    </section>
+  </main>
+
+  <main id="vista-lab" hidden>
+    <h2>Laboratorio</h2>
+    <p>Próximamente: resultados de la investigación y simulaciones del ordenador contra el ordenador.</p>
+  </main>
+
+  <pre id="autoprueba" hidden></pre>
+  <script type="module" src="src/ui/principal.js"></script>
 </body>
 </html>
