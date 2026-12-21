@@ -1,0 +1,76 @@
+{"n":2,"m":2,"restricciones":[],"intentos":"válidos","codigos":4,"V":3,"primerIntento":"00","cotaRecuento":2,"msTabla":11,"msBusqueda":2,"nodos":3}
+{"n":2,"m":3,"restricciones":[],"intentos":"válidos","codigos":9,"V":3,"primerIntento":"01","cotaRecuento":3,"msTabla":1,"msBusqueda":1,"nodos":4}
+{"n":2,"m":4,"restricciones":[],"intentos":"válidos","codigos":16,"V":4,"primerIntento":"01","cotaRecuento":3,"msTabla":2,"msBusqueda":2,"nodos":8}
+{"n":2,"m":5,"restricciones":[],"intentos":"válidos","codigos":25,"V":4,"primerIntento":"01","cotaRecuento":4,"msTabla":2,"msBusqueda":1,"nodos":11}
+{"n":2,"m":6,"restricciones":[],"intentos":"válidos","codigos":36,"V":5,"primerIntento":"01","cotaRecuento":4,"msTabla":2,"msBusqueda":4,"nodos":18}
+{"n":2,"m":7,"restricciones":[],"intentos":"válidos","codigos":49,"V":5,"primerIntento":"01","cotaRecuento":4,"msTabla":6,"msBusqueda":5,"nodos":23}
+{"n":2,"m":8,"restricciones":[],"intentos":"válidos","codigos":64,"V":6,"primerIntento":"01","cotaRecuento":4,"msTabla":13,"msBusqueda":12,"nodos":48}
+{"n":2,"m":9,"restricciones":[],"intentos":"válidos","codigos":81,"V":6,"primerIntento":"01","cotaRecuento":4,"msTabla":10,"msBusqueda":49,"nodos":41}
+{"n":2,"m":10,"restricciones":[],"intentos":"válidos","codigos":100,"V":7,"primerIntento":"01","cotaRecuento":5,"msTabla":16,"msBusqueda":64,"nodos":194}
+{"n":3,"m":2,"restricciones":[],"intentos":"válidos","codigos":8,"V":3,"primerIntento":"001","cotaRecuento":3,"msTabla":1,"msBusqueda":1,"nodos":4}
+{"n":3,"m":3,"restricciones":[],"intentos":"válidos","codigos":27,"V":4,"primerIntento":"001","cotaRecuento":3,"msTabla":10,"msBusqueda":15,"nodos":12}
+{"n":3,"m":4,"restricciones":[],"intentos":"válidos","codigos":64,"V":4,"primerIntento":"012","cotaRecuento":3,"msTabla":110,"msBusqueda":5,"nodos":34}
+{"n":3,"m":5,"restricciones":[],"intentos":"válidos","codigos":125,"V":5,"primerIntento":"012","cotaRecuento":4,"msTabla":45,"msBusqueda":24,"nodos":175}
+{"n":3,"m":6,"restricciones":[],"intentos":"válidos","codigos":216,"V":5,"primerIntento":"012","cotaRecuento":4,"msTabla":230,"msBusqueda":82,"nodos":92}
+{"n":3,"m":7,"restricciones":[],"intentos":"válidos","codigos":343,"V":6,"primerIntento":"012","cotaRecuento":4,"msTabla":55,"msBusqueda":1088,"nodos":18374}
+{"n":3,"m":8,"restricciones":[],"intentos":"válidos","codigos":512,"V":6,"primerIntento":"012","cotaRecuento":4,"msTabla":83,"msBusqueda":274,"nodos":782}
+{"n":3,"m":9,"restricciones":[],"intentos":"válidos","codigos":729,"V":6,"primerIntento":"012","cotaRecuento":5,"msTabla":147,"msBusqueda":254,"nodos":436}
+{"n":3,"m":10,"restricciones":[],"intentos":"válidos","V":null,"nota":"no termina en 300 s"}
+{"n":4,"m":2,"restricciones":[],"intentos":"válidos","codigos":16,"V":4,"primerIntento":"0001","cotaRecuento":3,"msTabla":21,"msBusqueda":3,"nodos":13}
+{"n":4,"m":3,"restricciones":[],"intentos":"válidos","codigos":81,"V":4,"primerIntento":"0001","cotaRecuento":3,"msTabla":64,"msBusqueda":10,"nodos":34}
+{"n":4,"m":4,"restricciones":[],"intentos":"válidos","codigos":256,"V":4,"primerIntento":"0012","cotaRecuento":4,"msTabla":67,"msBusqueda":49,"nodos":77}
+{"n":4,"m":5,"restricciones":[],"intentos":"válidos","codigos":625,"V":5,"primerIntento":"0011","cotaRecuento":4,"msTabla":162,"msBusqueda":177,"nodos":235}
+{"n":4,"m":6,"restricciones":[],"intentos":"válidos","codigos":1296,"V":5,"primerIntento":"0011","cotaRecuento":4,"msTabla":1580,"msBusqueda":1420,"nodos":427}
+{"n":4,"m":7,"restricciones":[],"intentos":"válidos","codigos":2401,"V":6,"primerIntento":"0123","cotaRecuento":5,"msTabla":5258,"msBusqueda":32498,"nodos":5834}
+{"n":4,"m":8,"restricciones":[],"intentos":"válidos","codigos":4096,"V":6,"primerIntento":"0123","cotaRecuento":5,"msTabla":10281,"msBusqueda":5020,"nodos":1483}
+{"n":5,"m":2,"restricciones":[],"intentos":"válidos","codigos":32,"V":4,"primerIntento":"00011","cotaRecuento":3,"msTabla":13,"msBusqueda":8,"nodos":32}
+{"n":5,"m":3,"restricciones":[],"intentos":"válidos","codigos":243,"V":4,"primerIntento":"00011","cotaRecuento":3,"msTabla":46,"msBusqueda":30,"nodos":93}
+{"n":5,"m":4,"restricciones":[],"intentos":"válidos","codigos":1024,"V":5,"primerIntento":"00012","cotaRecuento":4,"msTabla":289,"msBusqueda":379,"nodos":340}
+{"n":5,"m":5,"restricciones":[],"intentos":"válidos","V":null,"nota":"no termina en 300 s"}
+{"n":6,"m":2,"restricciones":[],"intentos":"válidos","codigos":64,"V":5,"primerIntento":"000001","cotaRecuento":3,"msTabla":23,"msBusqueda":26,"nodos":197}
+{"n":6,"m":3,"restricciones":[],"intentos":"válidos","codigos":729,"V":5,"primerIntento":"000001","cotaRecuento":4,"msTabla":885,"msBusqueda":419,"nodos":3979}
+{"n":6,"m":4,"restricciones":[],"intentos":"válidos","V":null,"nota":"no termina en 300 s"}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"válidos","codigos":360,"V":5,"primerIntento":"0123","cotaRecuento":4,"msTabla":78,"msBusqueda":216,"nodos":149}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"libres","codigos":360,"V":5,"primerIntento":"0123","cotaRecuento":4,"msTabla":530,"msBusqueda":336,"nodos":146}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-consecutivas-iguales"}],"intentos":"válidos","codigos":750,"V":5,"primerIntento":"0102","cotaRecuento":4,"msTabla":975,"msBusqueda":1393,"nodos":669}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-consecutivas-iguales"}],"intentos":"libres","codigos":750,"V":5,"primerIntento":"0112","cotaRecuento":4,"msTabla":960,"msBusqueda":4511,"nodos":1091}
+{"n":4,"m":6,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"válidos","codigos":162,"V":4,"primerIntento":"0101","cotaRecuento":4,"msTabla":20,"msBusqueda":17,"nodos":57}
+{"n":4,"m":6,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"libres","codigos":162,"V":4,"primerIntento":"0101","cotaRecuento":3,"msTabla":124,"msBusqueda":69,"nodos":53}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"válidos","codigos":648,"V":5,"primerIntento":"1033","cotaRecuento":4,"msTabla":312,"msBusqueda":1052,"nodos":868}
+{"n":4,"m":6,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"libres","codigos":648,"V":5,"primerIntento":"1033","cotaRecuento":4,"msTabla":697,"msBusqueda":4423,"nodos":1370}
+{"n":4,"m":6,"restricciones":[{"tipo":"max-repeticiones","r":2}],"intentos":"válidos","codigos":1170,"V":5,"primerIntento":"0011","cotaRecuento":4,"msTabla":1071,"msBusqueda":1216,"nodos":451}
+{"n":4,"m":6,"restricciones":[{"tipo":"max-repeticiones","r":2}],"intentos":"libres","codigos":1170,"V":5,"primerIntento":"0011","cotaRecuento":4,"msTabla":1650,"msBusqueda":2369,"nodos":451}
+{"n":4,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"válidos","codigos":690,"V":5,"primerIntento":"0044","cotaRecuento":4,"msTabla":399,"msBusqueda":1331,"nodos":903}
+{"n":4,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"libres","codigos":690,"V":5,"primerIntento":"0044","cotaRecuento":4,"msTabla":1294,"msBusqueda":3347,"nodos":1255}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"válidos","codigos":120,"V":5,"primerIntento":"012","cotaRecuento":4,"msTabla":10,"msBusqueda":10,"nodos":59}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"libres","codigos":120,"V":5,"primerIntento":"012","cotaRecuento":4,"msTabla":11,"msBusqueda":13,"nodos":92}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-consecutivas-iguales"}],"intentos":"válidos","codigos":150,"V":5,"primerIntento":"010","cotaRecuento":4,"msTabla":9,"msBusqueda":53,"nodos":923}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-consecutivas-iguales"}],"intentos":"libres","codigos":150,"V":5,"primerIntento":"010","cotaRecuento":4,"msTabla":17,"msBusqueda":77,"nodos":981}
+{"n":3,"m":6,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"válidos","codigos":54,"V":4,"primerIntento":"010","cotaRecuento":3,"msTabla":3,"msBusqueda":2,"nodos":20}
+{"n":3,"m":6,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"libres","codigos":54,"V":4,"primerIntento":"013","cotaRecuento":3,"msTabla":5,"msBusqueda":10,"nodos":24}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"válidos","codigos":135,"V":5,"primerIntento":"135","cotaRecuento":4,"msTabla":8,"msBusqueda":64,"nodos":2375}
+{"n":3,"m":6,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"libres","codigos":135,"V":5,"primerIntento":"135","cotaRecuento":4,"msTabla":10,"msBusqueda":191,"nodos":2873}
+{"n":4,"m":4,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"válidos","codigos":24,"V":5,"primerIntento":"0123","cotaRecuento":4,"msTabla":5,"msBusqueda":8,"nodos":35}
+{"n":4,"m":4,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"libres","codigos":24,"V":4,"primerIntento":"0011","cotaRecuento":3,"msTabla":7,"msBusqueda":10,"nodos":19}
+{"n":4,"m":4,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"válidos","codigos":32,"V":4,"primerIntento":"0101","cotaRecuento":3,"msTabla":3,"msBusqueda":3,"nodos":39}
+{"n":4,"m":4,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"libres","codigos":32,"V":3,"primerIntento":"0101","cotaRecuento":3,"msTabla":6,"msBusqueda":2,"nodos":8}
+{"n":3,"m":4,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"válidos","codigos":24,"V":4,"primerIntento":"012","cotaRecuento":3,"msTabla":2,"msBusqueda":1,"nodos":12}
+{"n":3,"m":4,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"libres","codigos":24,"V":4,"primerIntento":"001","cotaRecuento":3,"msTabla":3,"msBusqueda":2,"nodos":11}
+{"n":3,"m":5,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"válidos","codigos":24,"V":4,"primerIntento":"004","cotaRecuento":3,"msTabla":2,"msBusqueda":1,"nodos":12}
+{"n":3,"m":5,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"libres","codigos":24,"V":4,"primerIntento":"012","cotaRecuento":3,"msTabla":4,"msBusqueda":16,"nodos":50}
+{"n":4,"m":5,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"válidos","codigos":194,"V":5,"primerIntento":"0044","cotaRecuento":4,"msTabla":27,"msBusqueda":305,"nodos":8685}
+{"n":4,"m":5,"restricciones":[{"tipo":"diferencia-minima","k":3}],"intentos":"libres","codigos":194,"V":4,"primerIntento":"0011","cotaRecuento":4,"msTabla":31,"msBusqueda":214,"nodos":1722}
+{"n":3,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":4}],"intentos":"válidos","codigos":30,"V":4,"primerIntento":"015","cotaRecuento":3,"msTabla":2,"msBusqueda":3,"nodos":86}
+{"n":3,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":4}],"intentos":"libres","codigos":30,"V":4,"primerIntento":"005","cotaRecuento":3,"msTabla":3,"msBusqueda":5,"nodos":15}
+{"n":4,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":4}],"intentos":"válidos","codigos":302,"V":5,"primerIntento":"0015","cotaRecuento":4,"msTabla":32,"msBusqueda":122,"nodos":1095}
+{"n":4,"m":6,"restricciones":[{"tipo":"diferencia-minima","k":4}],"intentos":"libres","codigos":302,"V":5,"primerIntento":"0015","cotaRecuento":4,"msTabla":71,"msBusqueda":6211,"nodos":29796}
+{"n":4,"m":10,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"válidos","codigos":5000,"V":6,"primerIntento":"0135","cotaRecuento":5,"msTabla":7312,"msBusqueda":270633,"nodos":61366}
+{"n":4,"m":10,"restricciones":[],"intentos":"válidos","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"libres","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"diferencia-minima","k":7}],"intentos":"libres","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":9,"restricciones":[],"intentos":"válidos","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"libres","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"sin-repeticion"}],"intentos":"válidos","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"sin-dos-pares-seguidas"}],"intentos":"libres","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"diferencia-minima","k":7}],"intentos":"válidos","V":null,"nota":"no termina en 600 s"}
+{"n":4,"m":10,"restricciones":[{"tipo":"paridad-alterna"}],"intentos":"válidos","V":null,"nota":"no termina en 600 s"}
