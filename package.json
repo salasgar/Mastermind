@@ -1,0 +1,10 @@
+{
+  "name": "mastermind",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Juego de adivinar códigos (muertos y heridos) con reglas configurables y variante con trampas",
+  "scripts": {
+    "test": "node --test \"tests/*.test.js\""
+  }
+}
