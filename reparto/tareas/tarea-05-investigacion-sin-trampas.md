@@ -68,6 +68,10 @@ que hace el ordenador), `CERRADA`, tablón, commit de `hechos/` + `_ESTADO.md`, 
 - Las pruebas de `investigacion/` no entran en `npm test` (`node --test tests/`); si escribes `*.test.js` aquí, se lanzan
   con `node --test investigacion/sin-trampas/`.
 - Cálculos de más de 10 min: en segundo plano, con latidos; nunca resultados solo en `/tmp`.
+- (s-20261221T113759-745833ef) `node --test investigacion/sin-trampas/` con la carpeta como ruta **falla en Node 26**
+  («Cannot find module»): hay que pasar el patrón, `node --test "investigacion/sin-trampas/*.test.js"`.
+- (ídem) Con la 04 y la 06 a la vez, la carga del Mac pasó de 100 y los cálculos exactos de 216 a 1296 códigos no
+  acabaron en 20 min. Los casos de hasta ~160 códigos van en segundos; 4×10 con heurísticas, ~3 min (tabla de 100 MB).
 
 ## Prohibido
 - Presentar como demostrado lo que solo se ha calculado, o como calculado lo que se ha estimado.
