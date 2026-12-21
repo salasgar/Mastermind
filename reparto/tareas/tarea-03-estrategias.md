@@ -61,6 +61,8 @@ commit de `hechos/` + `_ESTADO.md`, `push` si hay `origin`.
 - Los módulos y los Worker de tipo `module` no cargan desde `file://`: siempre con servidor (comprobado el 2026-12-21).
 - `minimax` en 4×10 sin muestreo son 10⁸ evaluaciones en el primer intento: por eso el presupuesto.
 
+- Chrome sin cabeza con Worker: `--virtual-time-budget` no espera al cálculo del Worker (solo a la red), así que las órdenes largas parecen no responder. Prueba corta: `contarPosibles` sí responde. Comprobar `simular` con la interfaz real. En macOS no hay `timeout` ni `sed -i` sin sufijo (tarea 03, 2026-12-21).
+
 ## Prohibido
 - Cambiar la API de `src/motor/` (es de la 02): si hace falta algo, añádelo en `src/estrategias/` o proponlo en la terminada.
 - Tocar `index.html`, `src/ui/`, `investigacion/`. Dependencias. `git add .`, `-A`, `commit -a`, `stash`, `reset --hard`.
