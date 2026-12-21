@@ -269,6 +269,7 @@ investigacion/sin-trampas/juego-codigo.js: doble oráculo; el juego restringido 
 | 3×4 | +0,4854 | +0,1274 | +0,0239 | +0,1048 | +0,0039 | +0,0083 | +0 |
 | 4×3 | +0,4681 | +0,12 | +0,0401 | +0,139 | +0,0008 | +0,0069 | +0 |
 | 3×5 sin-repeticion | +0,4 | +0,07 | +0 | +0,0348 | +0 | +0,0028 | +0 |
+| 3×6 sin-consecutivas-iguales | +0,3312 | +0,1165 | +0,0295 | +0,1233 | +0,0052 | +0,0088 | +0,00213 |
 | 4×4 sin-consecutivas-iguales | +0,3457 | +0,0556 | +0,0535 | +0,1398 | 0 | +0,0009 | +0,00009 |
 | 4×6 paridad-alterna | +0,4273 | +0,213 | +0,0425 | +0,121 | +0,0102 | +0,0171 | +0,00613 |
 | 3×6 sin-dos-pares-seguidas | +0,3599 | +0,1362 | +0,0335 | +0,1787 | +0,0137 | +0,0249 | +0,00461 |
@@ -288,6 +289,7 @@ investigacion/sin-trampas/carrera.js. Exacto. «Lo más que se le saca»: mejor 
 | 3×4 | 3,2188 | 3,2188 | 0,016 · 0,078 · 0,578 · 0,328 · 0 · 0 · 0 | 0,016 · 0,094 · 0,547 · 0,344 · 0 · 0 · 0 |
 | 4×3 | 3,037 | 3,037 | 0,012 · 0,086 · 0,753 · 0,148 · 0 · 0 · 0 | 0,012 · 0,099 · 0,728 · 0,16 · 0 · 0 · 0 |
 | 3×5 sin-repeticion | 3,2667 | 3,2667 | 0,017 · 0,083 · 0,517 · 0,383 · 0 · 0 · 0 | 0,017 · 0,083 · 0,517 · 0,383 · 0 · 0 · 0 |
+| 3×6 sin-consecutivas-iguales | 3,7067 | 3,7067 | 0,007 · 0,04 · 0,287 · 0,573 · 0,093 · 0 · 0 | 0,007 · 0,04 · 0,26 · 0,627 · 0,067 · 0 · 0 |
 | 4×4 sin-consecutivas-iguales | 3,2037 | 3,2037 | 0,009 · 0,102 · 0,565 · 0,324 · 0 · 0 · 0 | 0,009 · 0,102 · 0,565 · 0,324 · 0 · 0 · 0 |
 | 4×6 paridad-alterna | 3,4321 | 3,4321 | 0,006 · 0,068 · 0,451 · 0,438 · 0,037 · 0 · 0 | 0,006 · 0,068 · 0,426 · 0,488 · 0,012 · 0 · 0 |
 | 3×6 sin-dos-pares-seguidas | 3,6667 | 3,6667 | 0,007 · 0,03 · 0,319 · 0,578 · 0,067 · 0 · 0 | 0,007 · 0,044 · 0,267 · 0,637 · 0,044 · 0 · 0 |
@@ -361,7 +363,8 @@ investigacion/sin-trampas/grande.js. Entre árboles deterministas, exacto; con l
   renunciar a algo: 1/78 de ronda. En 4×6 pasa lo mismo, con 1/1296 de ronda: Koyama y Lai necesitan 6 intentos y con
   5 la mejor media es 5626/1296.
 - *Carrera.*
-  - **Contra el árbol de media óptima se puede ganar** en 2×6, 3×4, 4×3, 4×6 paridad alterna y 3×6 diferencia mínima.
+  - **Contra el árbol de media óptima se puede ganar** en 2×6, 3×4, 4×3, 4×6 paridad alterna, 3×6 diferencia mínima y
+    3×6 sin consecutivas iguales.
   - El árbol que lo hace y que resulta ser el equilibrio tiene, en todos los casos calculados, la **misma media** que el
     óptimo pero **menos partidas largas**. Por ejemplo, en 2×6 la media óptima deja un 19,4 % de partidas de 5 rondas y
     el equilibrio un 13,9 %.
@@ -392,7 +395,7 @@ Lo que sigue son conjeturas con su evidencia, no resultados.
   - Conjetura razonable: lo que de verdad paga es lo que hace [D5] en un caso extremo, jugársela un poco antes cuando
     el rival va a acertar pronto. No sabemos cuánto antes.
 - **[A3] ¿Hay siempre un árbol de media óptima que sea equilibrio de la carrera sin mirar al rival?**
-  - Ha pasado en los 11 casos calculados: el equilibrio tiene siempre la media óptima, y siempre es un único árbol, sin mezcla.
+  - Ha pasado en los 12 casos calculados: el equilibrio tiene siempre la media óptima, y siempre es un único árbol, sin mezcla.
   - Pero en Bulls and Cows la estrategia «más fuerte» de Tanaka tiene media mayor que la óptima. Falta saber si algún
     otro árbol de media óptima también es imbatible. Abierto.
 - **[A4] La lotería óptima del código en la carrera** (pago P(gano) − P(pierdo), no E[T]).

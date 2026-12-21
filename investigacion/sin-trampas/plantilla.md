@@ -212,7 +212,8 @@ por otras sesiones):
   renunciar a algo: 1/78 de ronda. En 4×6 pasa lo mismo, con 1/1296 de ronda: Koyama y Lai necesitan 6 intentos y con
   5 la mejor media es 5626/1296.
 - *Carrera.*
-  - **Contra el árbol de media óptima se puede ganar** en 2×6, 3×4, 4×3, 4×6 paridad alterna y 3×6 diferencia mínima.
+  - **Contra el árbol de media óptima se puede ganar** en 2×6, 3×4, 4×3, 4×6 paridad alterna, 3×6 diferencia mínima y
+    3×6 sin consecutivas iguales.
   - El árbol que lo hace y que resulta ser el equilibrio tiene, en todos los casos calculados, la **misma media** que el
     óptimo pero **menos partidas largas**. Por ejemplo, en 2×6 la media óptima deja un 19,4 % de partidas de 5 rondas y
     el equilibrio un 13,9 %.
@@ -243,7 +244,7 @@ Lo que sigue son conjeturas con su evidencia, no resultados.
   - Conjetura razonable: lo que de verdad paga es lo que hace [D5] en un caso extremo, jugársela un poco antes cuando
     el rival va a acertar pronto. No sabemos cuánto antes.
 - **[A3] ¿Hay siempre un árbol de media óptima que sea equilibrio de la carrera sin mirar al rival?**
-  - Ha pasado en los 11 casos calculados: el equilibrio tiene siempre la media óptima, y siempre es un único árbol, sin mezcla.
+  - Ha pasado en los 12 casos calculados: el equilibrio tiene siempre la media óptima, y siempre es un único árbol, sin mezcla.
   - Pero en Bulls and Cows la estrategia «más fuerte» de Tanaka tiene media mayor que la óptima. Falta saber si algún
     otro árbol de media óptima también es imbatible. Abierto.
 - **[A4] La lotería óptima del código en la carrera** (pago P(gano) − P(pierdo), no E[T]).
