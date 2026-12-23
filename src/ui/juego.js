@@ -6,7 +6,7 @@ export const CONFIG_INICIAL = Object.freeze({
   restricciones: [],
   trampasHumano: false,
   trampasOrdenador: false,
-  estrategia: 'minimax',
+  estrategia: 'recomendada',
   respuestasManuales: false,
   asistente: true,
   verRivales: false,
@@ -59,7 +59,7 @@ export class Sesion {
 
   async prepararRonda() {
     const historialRival = this.partida.jugadores.A.historial;
-    this.intentoOrdenador = await this.calc.elegirIntento(this.config, historialRival, this.cfg.estrategia);
+    this.intentoOrdenador = await this.calc.elegirIntento(this.config, historialRival, this.cfg.estrategia, this.cfg.trampasHumano);
   }
 
   get estado() {

@@ -45,3 +45,20 @@ input.codigo { width: 9em; }
   .codigo { font-size: 1.25rem; }
   input.codigo { width: 7.5em; }
 }
+#vista-lab section { margin-top: 12px; }
+#vista-lab dl { margin: 0 0 8px; }
+#vista-lab dt { font-weight: 600; margin-top: 6px; }
+#vista-lab dd { margin: 2px 0 0; }
+details { margin: 6px 0; }
+summary { cursor: pointer; padding: 6px 0; }
+.tabla-ancha { overflow-x: auto; }
+.tabla-ancha table { border-collapse: collapse; font-size: .85rem; }
+.tabla-ancha th, .tabla-ancha td { border: 1px solid var(--borde); padding: 3px 7px; text-align: right; white-space: nowrap; }
+.tabla-ancha th { background: var(--fondo); position: sticky; top: 0; }
+.tabla-ancha td:first-child, .tabla-ancha th:first-child { text-align: left; }
+#lab-progreso { width: 100%; margin-top: 8px; }
+.barra-h { display: grid; grid-template-columns: 6.5em 1fr 8em; align-items: center; gap: 8px; margin: 3px 0; font-size: .9rem; }
+.barra-h .relleno { display: block; height: 14px; background: var(--acento); border-radius: 3px; min-width: 2px; }
+.barra-h span:last-child { text-align: right; color: var(--suave); }
+#lab-resultado { font-weight: 600; }
+a { color: var(--acento); }

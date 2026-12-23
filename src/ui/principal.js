@@ -1,6 +1,7 @@
-import { CATALOGO } from '../motor/index.js';
 import { ESTRATEGIAS } from '../estrategias/index.js';
 import { calculadora } from './cliente.js';
+import { pintarRestricciones, leerRestricciones } from './restricciones.js';
+import { iniciarLaboratorio } from './laboratorio.js';
 import { Sesion, CONFIG_INICIAL, contarValidos, motivoInvalido, configDelMotor } from './juego.js';
 
 const $ = (id) => document.getElementById(id);
@@ -20,50 +21,8 @@ function guardar(cfg) {
 let cfg = leerGuardada();
 let sesion = null;
 
-function pintarRestricciones() {
-  const cont = $('cfg-restricciones');
-  cont.textContent = '';
-  for (const [tipo, def] of Object.entries(CATALOGO)) {
-    const activa = cfg.restricciones.find((r) => r.tipo === tipo);
-    const fila = document.createElement('div');
-    fila.className = 'restriccion';
-    const et = document.createElement('label');
-    et.className = 'casilla';
-    const cb = document.createElement('input');
-    cb.type = 'checkbox';
-    cb.checked = !!activa;
-    cb.dataset.tipo = tipo;
-    et.append(cb, ` ${def.nombre}`);
-    fila.append(et);
-    for (const p of def.parametros) {
-      const campo = document.createElement('input');
-      campo.type = 'number';
-      campo.min = '0';
-      campo.className = 'parametro';
-      campo.dataset.tipo = tipo;
-      campo.dataset.param = p;
-      campo.setAttribute('aria-label', `${def.nombre}: ${p}`);
-      campo.value = activa ? activa[p] : (p === 'k' ? 7 : 2);
-      fila.append(' ', p, ' = ', campo);
-    }
-    const d = document.createElement('p');
-    d.className = 'nota';
-    d.textContent = def.descripcion;
-    fila.append(d);
-    cont.append(fila);
-  }
-}
-
 function leerFormulario() {
-  const restricciones = [];
-  for (const cb of $('cfg-restricciones').querySelectorAll('input[type=checkbox]')) {
-    if (!cb.checked) continue;
-    const r = { tipo: cb.dataset.tipo };
-    for (const c of $('cfg-restricciones').querySelectorAll(`input.parametro[data-tipo="${r.tipo}"]`)) {
-      r[c.dataset.param] = Number(c.value);
-    }
-    restricciones.push(r);
-  }
+  const restricciones = leerRestricciones($('cfg-restricciones'));
   return {
     n: Number($('cfg-n').value),
     m: Number($('cfg-m').value),
@@ -230,8 +189,8 @@ function cambiarPestana(lab) {
 }
 
 function iniciar() {
-  for (const [k, d] of Object.entries(ESTRATEGIAS.adivinar)) $('cfg-estrategia').append(new Option(k, k));
-  pintarRestricciones();
+  for (const k of Object.keys(ESTRATEGIAS.adivinar)) $('cfg-estrategia').append(new Option(k, k));
+  pintarRestricciones($('cfg-restricciones'), cfg.restricciones);
   volcarFormulario();
   refrescarConfig();
   $('panel-config').addEventListener('input', refrescarConfig);
@@ -241,6 +200,8 @@ function iniciar() {
   $('otra').addEventListener('click', () => { $('panel-partida').hidden = true; $('panel-config').hidden = false; });
   $('pestana-juego').addEventListener('click', () => cambiarPestana(false));
   $('pestana-lab').addEventListener('click', () => cambiarPestana(true));
+  iniciarLaboratorio();
+  if (location.hash === '#laboratorio') cambiarPestana(true);
 
   if (new URLSearchParams(location.search).get('autoprueba') === '1') {
     const pre = $('autoprueba');

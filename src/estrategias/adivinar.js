@@ -2,6 +2,7 @@ import { codigosValidos, posibles, respuesta, claveRespuesta, indiceDe } from '.
 import { crearAzar, elegirAlAzar, enteroAlAzar } from './azar.js';
 
 export const PRESUPUESTO_POR_DEFECTO = 2e7;
+const PRESUPUESTO_PRIMERA_RONDA = 2e6;
 const MAX_CACHE = 50000;
 const cache = new Map();
 
@@ -76,7 +77,9 @@ function mejorIntento(config, candidatos, tipo, presupuesto, azar) {
   return { intento: mejor, muestreado };
 }
 
-export function elegirIntento(config, historial, { estrategia = 'minimax', azar = crearAzar(1), presupuesto = PRESUPUESTO_POR_DEFECTO } = {}) {
+export function elegirIntento(config, historial, { estrategia = 'minimax', azar = crearAzar(1), presupuesto = PRESUPUESTO_POR_DEFECTO, rivalConTrampas = false } = {}) {
+  if (estrategia === 'recomendada') estrategia = rivalConTrampas ? 'minimax' : 'entropia';
+  if (historial.length === 0) presupuesto = Math.min(presupuesto, PRESUPUESTO_PRIMERA_RONDA);
   const candidatos = posibles(config, historial);
   if (candidatos.length === 0) throw new Error('No queda ningún código posible: las respuestas del historial son incoherentes.');
   if (candidatos.length === 1) return [...candidatos[0]];

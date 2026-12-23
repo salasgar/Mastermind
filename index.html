@@ -80,7 +80,42 @@
 
   <main id="vista-lab" hidden>
     <h2>Laboratorio</h2>
-    <p>Próximamente: resultados de la investigación y simulaciones del ordenador contra el ordenador.</p>
+    <p class="nota">Lo que se ha investigado sobre las tres preguntas del juego, con sus tablas, y un simulador de partidas del ordenador contra el ordenador.</p>
+    <div id="lab-investigacion"><p class="nota">Cargando la investigación…</p></div>
+
+    <section id="lab-simulador">
+      <h3>Simulador: ordenador contra ordenador</h3>
+      <form id="lab-form" autocomplete="off">
+        <div class="fila">
+          <label>Cifras (n) <input id="lab-n" type="number" min="1" max="8" value="4" inputmode="numeric"></label>
+          <label>Base (m) <input id="lab-m" type="number" min="2" max="16" value="6" inputmode="numeric"></label>
+          <label>Partidas <input id="lab-partidas" type="number" min="1" max="5000" value="200" inputmode="numeric"></label>
+          <label>Semilla <input id="lab-semilla" type="number" min="0" value="1" inputmode="numeric"></label>
+        </div>
+        <fieldset>
+          <legend>Reglas adicionales sobre los códigos</legend>
+          <div id="lab-restricciones"></div>
+        </fieldset>
+        <div class="columnas">
+          <fieldset>
+            <legend>Jugador A</legend>
+            <label>Estrategia al adivinar <select id="lab-estrategia-A"></select></label>
+            <label class="casilla"><input id="lab-trampas-A" type="checkbox"> Juega con trampas</label>
+          </fieldset>
+          <fieldset>
+            <legend>Jugador B</legend>
+            <label>Estrategia al adivinar <select id="lab-estrategia-B"></select></label>
+            <label class="casilla"><input id="lab-trampas-B" type="checkbox"> Juega con trampas</label>
+          </fieldset>
+        </div>
+        <p class="nota">Con n y m grandes (por ejemplo 4 cifras en base 10) cada partida tarda más y minimax o entropía pueden necesitar bastantes segundos por jugada; empieza con pocas partidas.</p>
+        <button type="submit" id="lab-simular" class="principal">Simular</button>
+        <progress id="lab-progreso" value="0" max="1" hidden></progress>
+        <p id="lab-error" class="error" role="alert"></p>
+      </form>
+      <p id="lab-resultado"></p>
+      <div id="lab-histograma" aria-label="Histograma de rondas"></div>
+    </section>
   </main>
 
   <pre id="autoprueba" hidden></pre>

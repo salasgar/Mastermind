@@ -1,5 +1,7 @@
 import { Sesion, CONFIG_INICIAL } from './juego.js';
 import { calculadora } from './cliente.js';
+import { cargarInvestigacion, mostrarResultado } from './laboratorio.js';
+import { simular } from './cliente.js';
 import { respuesta, textoACodigo, codigoATexto, posibles } from '../motor/index.js';
 
 async function partida(nombre, extra, aviso) {
@@ -36,10 +38,26 @@ async function partida(nombre, extra, aviso) {
   return `${nombre}: ${s.estado} en ${s.rondas.length} rondas`;
 }
 
+async function laboratorio(aviso) {
+  aviso('laboratorio: cargando tablas');
+  const datos = await cargarInvestigacion();
+  for (const id of ['sin-trampas', 'con-trampas']) {
+    if (!datos[id].tablas.length || !Object.keys(datos[id].recomendaciones).length) throw new Error(`laboratorio: ${id} vacío`);
+  }
+  if (!document.querySelector('#lab-investigacion details')) throw new Error('laboratorio: no se han pintado las tablas');
+  aviso('laboratorio: simulando 20 partidas');
+  const r = await simular({ config: { n: 3, m: 4, restricciones: [] }, A: { estrategia: 'recomendada' }, B: { estrategia: 'recomendada', trampas: true }, partidas: 20, semilla: 1 });
+  if (r.ganaA + r.ganaB + r.empates !== 20) throw new Error('laboratorio: la simulación no suma 20 partidas');
+  mostrarResultado(r, 20);
+  if (!document.querySelector('#lab-histograma .relleno')) throw new Error('laboratorio: no se pinta el histograma');
+  return `laboratorio: ${datos['sin-trampas'].tablas.length}+${datos['con-trampas'].tablas.length} tablas y 20 partidas simuladas (A ${r.ganaA}, B ${r.ganaB}, empates ${r.empates})`;
+}
+
 export async function autoprueba(aviso = () => {}) {
   const lineas = [];
   lineas.push(await partida('sin trampas', {}, aviso));
   lineas.push(await partida('ordenador con trampas', { trampasOrdenador: true }, aviso));
   lineas.push(await partida('respuestas a mano', { respuestasManuales: true }, aviso));
+  lineas.push(await laboratorio(aviso));
   return lineas;
 }
