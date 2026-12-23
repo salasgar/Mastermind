@@ -10,7 +10,7 @@ Ficha del proyecto —rutas, decisiones, protocolo común, frase de arranque—:
 Autorizaciones firmadas: `autorizaciones.md`
 Ninguno de los dos se regenera nunca; este fichero sí, entero.
 
-Regenerado: 2026-12-21T12:32:51Z · por la sesión s-20261221T113800-cc517ae1 (al cerrar la 06)
+Regenerado: 2026-12-23T12:28:40Z · por la sesión s-20261223T122354-d1bef200 (al cerrar la 07)
 
 ## Antes de hacer nada
 
@@ -75,7 +75,7 @@ fichero; BLOQUEADA si falta una precondición; PENDIENTE en lo demás. «Banda»
 | 04 | Interfaz de juego | tareas/tarea-04-interfaz.md | 03 LISTA | 90 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/` | LISTA | |
 | 05 | Investigación sin trampas (preguntas 1-2) | tareas/tarea-05-investigacion-sin-trampas.md | 02 LISTA | 120 min | ALTO | — | `investigacion/sin-trampas/`, `docs/investigacion/sin-trampas.*` | LISTA | |
 | 06 | Investigación con trampas (pregunta 3) | tareas/tarea-06-investigacion-con-trampas.md | 02 LISTA | 90 min | ALTO | — | `investigacion/con-trampas/`, `docs/investigacion/con-trampas.*` | LISTA | |
-| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | PENDIENTE (precondiciones cumplidas: libre) | |
+| 07 | Laboratorio, README final y aviso | tareas/tarea-07-laboratorio-y-cierre.md | 04, 05, 06, 08 LISTAS | 60 min | MEDIO | — | `index.html`, `css/`, `src/ui/`, `herramientas/`, `README.md` (+ `src/estrategias/` si procede) | LISTA | |
 | 08 | GitHub y Pages | tareas/tarea-08-github-pages.md | 01 LISTA y firma A1 (mírala en `autorizaciones.md`) | 15 min | BAJO | — (va tras la 01) | ninguno del producto (remoto y ajustes de GitHub) | LISTA | |
 
 Bandas hoy (de `proyecto.md`, comprobado el 2026-12-08): ALTO = Opus 5.5, esfuerzo Alto · MEDIO = Sonnet 5.5, esfuerzo
@@ -85,6 +85,7 @@ Medio · BAJO = Haiku 5.5, esfuerzo Medio.
 
 Derivado de `hechos/terminadas/`. Una línea por fichero, más reciente arriba.
 
+- LISTA · tarea 07 · 2026-12-23 12:28 · s-20261223T122354-d1bef200 · commit fd3c6ee · npm test en verde (19 pruebas) y comprobar-web.sh local y publicado TODO OK · reparto/hechos/terminadas/
 - LISTA · tarea 06 · 2026-12-21 12:32 · s-20261221T113800-cc517ae1 · commit 75ece6b · npm test en verde (14 pruebas) + 7 de investigacion/con-trampas · reparto/hechos/terminadas/
 - LISTA · tarea 04 · 2026-12-21 12:23 · s-20261221T113800-b1a1e203 · commit 7b6432d · npm test en verde (14 pruebas) y comprobar-web.sh TODO OK · reparto/hechos/terminadas/
 - LISTA · tarea 05 · 2026-12-21 12:20 · s-20261221T113759-745833ef · commit c518e9f · npm test en verde (14 pruebas) + 11 de investigacion/sin-trampas · reparto/hechos/terminadas/
